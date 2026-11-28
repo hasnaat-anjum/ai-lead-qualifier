@@ -76,12 +76,13 @@ Red flags: none
 Green flags:
   + Budget stated, Deadline stated, Came by referral, ...
 
-Questions to ask:
-  ? How did you find me?
+Questions to ask: none — the message covers everything needed.
 
 Suggested reply:
 Hi Sarah,
 Thank you for contacting me about your website development project.
+You mentioned a budget of $1,200.00. You mentioned a deadline of 20 December 2026.
+Your message covers everything I need, so I will prepare a quote and share it shortly.
 ...
 ```
 
